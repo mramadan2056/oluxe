@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "386813778540",
+    "project_id": "oluex-286d9",
+    "storage_bucket": "oluex-286d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386813778540:android:fdbc5307871d976aadd649",
+        "android_client_info": {
+          "package_name": "com.tocaan.oluxe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASbEOcDqQlbiv7eW4ccRBwYp98OqLzXik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
